@@ -1,0 +1,84 @@
+2026-09-26T15:39:03,851 [main] INFO  (TestBase.java:59) - browserName is: edge
+2026-09-26T15:39:03,856 [main] INFO  (TestBase.java:60) - url is: https://o3.openmrs.org/openmrs/index.htm
+2026-09-26T15:39:03,857 [main] INFO  (TestBase.java:62) - username is: Admin
+2026-09-26T15:39:03,858 [main] INFO  (TestBase.java:63) - password is: Admin123
+2026-09-26T15:39:09,275 [main] INFO  (LoginPage.java:28) - Entering login credentials
+2026-09-26T15:39:09,287 [main] INFO  (TestUtil.java:454) - Enter text [[EdgeDriver: MicrosoftEdge on windows (e8f98e29c000719da3ec6692e40bc1a3)] -> id: username]
+2026-09-26T15:39:09,292 [main] INFO  (TestUtil.java:366) - Find elementWhenVisible [[EdgeDriver: MicrosoftEdge on windows (e8f98e29c000719da3ec6692e40bc1a3)] -> id: username]
+2026-09-26T15:39:09,292 [main] INFO  (TestUtil.java:845) - Wait for visibility of element [[EdgeDriver: MicrosoftEdge on windows (e8f98e29c000719da3ec6692e40bc1a3)] -> id: username]
+2026-09-26T15:39:10,495 [main] INFO  (TestUtil.java:454) - Enter text [[EdgeDriver: MicrosoftEdge on windows (e8f98e29c000719da3ec6692e40bc1a3)] -> id: password]
+2026-09-26T15:39:10,510 [main] INFO  (TestUtil.java:366) - Find elementWhenVisible [[EdgeDriver: MicrosoftEdge on windows (e8f98e29c000719da3ec6692e40bc1a3)] -> id: password]
+2026-09-26T15:39:10,528 [main] INFO  (TestUtil.java:845) - Wait for visibility of element [[EdgeDriver: MicrosoftEdge on windows (e8f98e29c000719da3ec6692e40bc1a3)] -> id: password]
+2026-09-26T15:39:11,729 [main] INFO  (LoginPage.java:32) - Clicking on Login button
+2026-09-26T15:39:11,751 [main] INFO  (TestUtil.java:356) - Click [[EdgeDriver: MicrosoftEdge on windows (e8f98e29c000719da3ec6692e40bc1a3)] -> xpath: //*[@value='Log In']]
+2026-09-26T15:39:11,764 [main] INFO  (TestUtil.java:378) - Find elementWhenVisible [[EdgeDriver: MicrosoftEdge on windows (e8f98e29c000719da3ec6692e40bc1a3)] -> xpath: //*[@value='Log In']]
+2026-09-26T15:39:11,774 [main] INFO  (TestUtil.java:835) - Wait for clickability of element [[EdgeDriver: MicrosoftEdge on windows (e8f98e29c000719da3ec6692e40bc1a3)] -> xpath: //*[@value='Log In']]
+2026-09-26T15:41:38,411 [main] INFO  (TestBase.java:59) - browserName is: edge
+2026-09-26T15:41:38,415 [main] INFO  (TestBase.java:60) - url is: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-09-26T15:41:38,417 [main] INFO  (TestBase.java:62) - username is: Admin
+2026-09-26T15:41:38,419 [main] INFO  (TestBase.java:63) - password is: admin123
+2026-09-26T15:41:43,978 [main] INFO  (LoginPage.java:28) - Entering login credentials
+2026-09-26T15:42:25,646 [main] INFO  (TestBase.java:59) - browserName is: edge
+2026-09-26T15:42:25,650 [main] INFO  (TestBase.java:60) - url is: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-09-26T15:42:25,651 [main] INFO  (TestBase.java:62) - username is: Admin
+2026-09-26T15:42:25,651 [main] INFO  (TestBase.java:63) - password is: admin123
+2026-09-26T15:42:30,853 [main] INFO  (LoginPage.java:26) - Entering login credentials
+2026-09-26T15:42:31,217 [main] INFO  (TestUtil.java:454) - Enter text [[EdgeDriver: MicrosoftEdge on windows (e22185d5d5c01bd1a0053e8f85b0a14e)] -> xpath: //*[@*='username']]
+2026-09-26T15:42:31,229 [main] INFO  (TestUtil.java:366) - Find elementWhenVisible [[EdgeDriver: MicrosoftEdge on windows (e22185d5d5c01bd1a0053e8f85b0a14e)] -> xpath: //*[@*='username']]
+2026-09-26T15:42:31,244 [main] INFO  (TestUtil.java:845) - Wait for visibility of element [[EdgeDriver: MicrosoftEdge on windows (e22185d5d5c01bd1a0053e8f85b0a14e)] -> xpath: //*[@*='username']]
+2026-09-26T15:42:32,489 [main] INFO  (TestUtil.java:454) - Enter text [[EdgeDriver: MicrosoftEdge on windows (e22185d5d5c01bd1a0053e8f85b0a14e)] -> xpath: //*[@*='password']]
+2026-09-26T15:42:32,497 [main] INFO  (TestUtil.java:366) - Find elementWhenVisible [[EdgeDriver: MicrosoftEdge on windows (e22185d5d5c01bd1a0053e8f85b0a14e)] -> xpath: //*[@*='password']]
+2026-09-26T15:42:32,505 [main] INFO  (TestUtil.java:845) - Wait for visibility of element [[EdgeDriver: MicrosoftEdge on windows (e22185d5d5c01bd1a0053e8f85b0a14e)] -> xpath: //*[@*='password']]
+2026-09-26T15:42:33,700 [main] INFO  (LoginPage.java:30) - Clicking on Login button
+2026-09-26T15:42:33,716 [main] INFO  (TestUtil.java:356) - Click [[EdgeDriver: MicrosoftEdge on windows (e22185d5d5c01bd1a0053e8f85b0a14e)] -> xpath: //*[@*='submit']]
+2026-09-26T15:42:33,730 [main] INFO  (TestUtil.java:378) - Find elementWhenVisible [[EdgeDriver: MicrosoftEdge on windows (e22185d5d5c01bd1a0053e8f85b0a14e)] -> xpath: //*[@*='submit']]
+2026-09-26T15:42:33,743 [main] INFO  (TestUtil.java:835) - Wait for clickability of element [[EdgeDriver: MicrosoftEdge on windows (e22185d5d5c01bd1a0053e8f85b0a14e)] -> xpath: //*[@*='submit']]
+2026-09-26T15:42:36,284 [main] INFO  (TestUtil.java:390) - Element displayed [[EdgeDriver: MicrosoftEdge on windows (e22185d5d5c01bd1a0053e8f85b0a14e)] -> xpath: //*[@*='client brand banner']]
+2026-09-26T15:44:53,884 [main] INFO  (TestBase.java:59) - browserName is: edge
+2026-09-26T15:44:53,888 [main] INFO  (TestBase.java:60) - url is: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-09-26T15:44:53,889 [main] INFO  (TestBase.java:62) - username is: Admin
+2026-09-26T15:44:53,889 [main] INFO  (TestBase.java:63) - password is: admin123
+2026-09-26T15:44:58,380 [main] INFO  (LoginPage.java:26) - Entering login credentials
+2026-09-26T15:44:58,806 [main] INFO  (TestUtil.java:454) - Enter text [[EdgeDriver: MicrosoftEdge on windows (d4b6bbd7435f62a24604520d4667f006)] -> xpath: //*[@*='username']]
+2026-09-26T15:44:58,819 [main] INFO  (TestUtil.java:366) - Find elementWhenVisible [[EdgeDriver: MicrosoftEdge on windows (d4b6bbd7435f62a24604520d4667f006)] -> xpath: //*[@*='username']]
+2026-09-26T15:44:58,823 [main] INFO  (TestUtil.java:845) - Wait for visibility of element [[EdgeDriver: MicrosoftEdge on windows (d4b6bbd7435f62a24604520d4667f006)] -> xpath: //*[@*='username']]
+2026-09-26T15:45:00,131 [main] INFO  (TestUtil.java:454) - Enter text [[EdgeDriver: MicrosoftEdge on windows (d4b6bbd7435f62a24604520d4667f006)] -> xpath: //*[@*='password']]
+2026-09-26T15:45:00,141 [main] INFO  (TestUtil.java:366) - Find elementWhenVisible [[EdgeDriver: MicrosoftEdge on windows (d4b6bbd7435f62a24604520d4667f006)] -> xpath: //*[@*='password']]
+2026-09-26T15:45:00,150 [main] INFO  (TestUtil.java:845) - Wait for visibility of element [[EdgeDriver: MicrosoftEdge on windows (d4b6bbd7435f62a24604520d4667f006)] -> xpath: //*[@*='password']]
+2026-09-26T15:45:01,587 [main] INFO  (LoginPage.java:30) - Clicking on Login button
+2026-09-26T15:45:01,618 [main] INFO  (TestUtil.java:356) - Click [[EdgeDriver: MicrosoftEdge on windows (d4b6bbd7435f62a24604520d4667f006)] -> xpath: //*[@*='submit']]
+2026-09-26T15:45:01,629 [main] INFO  (TestUtil.java:378) - Find elementWhenVisible [[EdgeDriver: MicrosoftEdge on windows (d4b6bbd7435f62a24604520d4667f006)] -> xpath: //*[@*='submit']]
+2026-09-26T15:45:01,641 [main] INFO  (TestUtil.java:835) - Wait for clickability of element [[EdgeDriver: MicrosoftEdge on windows (d4b6bbd7435f62a24604520d4667f006)] -> xpath: //*[@*='submit']]
+2026-09-26T15:45:05,416 [main] INFO  (TestUtil.java:390) - Element displayed [[EdgeDriver: MicrosoftEdge on windows (d4b6bbd7435f62a24604520d4667f006)] -> xpath: //*[@*='client brand banner']]
+2026-09-26T15:48:58,661 [main] INFO  (TestBase.java:59) - browserName is: edge
+2026-09-26T15:48:58,665 [main] INFO  (TestBase.java:60) - url is: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-09-26T15:48:58,666 [main] INFO  (TestBase.java:62) - username is: Admin
+2026-09-26T15:48:58,666 [main] INFO  (TestBase.java:63) - password is: admin123
+2026-09-26T15:49:04,304 [main] INFO  (LoginPage.java:26) - Entering login credentials
+2026-09-26T15:49:05,759 [main] INFO  (TestUtil.java:454) - Enter text [[EdgeDriver: MicrosoftEdge on windows (4f6f6e3cb07296d399f41b65040c6e50)] -> xpath: //*[@*='username']]
+2026-09-26T15:49:05,765 [main] INFO  (TestUtil.java:366) - Find elementWhenVisible [[EdgeDriver: MicrosoftEdge on windows (4f6f6e3cb07296d399f41b65040c6e50)] -> xpath: //*[@*='username']]
+2026-09-26T15:49:05,772 [main] INFO  (TestUtil.java:845) - Wait for visibility of element [[EdgeDriver: MicrosoftEdge on windows (4f6f6e3cb07296d399f41b65040c6e50)] -> xpath: //*[@*='username']]
+2026-09-26T15:49:07,065 [main] INFO  (TestUtil.java:454) - Enter text [[EdgeDriver: MicrosoftEdge on windows (4f6f6e3cb07296d399f41b65040c6e50)] -> xpath: //*[@*='password']]
+2026-09-26T15:49:07,073 [main] INFO  (TestUtil.java:366) - Find elementWhenVisible [[EdgeDriver: MicrosoftEdge on windows (4f6f6e3cb07296d399f41b65040c6e50)] -> xpath: //*[@*='password']]
+2026-09-26T15:49:07,081 [main] INFO  (TestUtil.java:845) - Wait for visibility of element [[EdgeDriver: MicrosoftEdge on windows (4f6f6e3cb07296d399f41b65040c6e50)] -> xpath: //*[@*='password']]
+2026-09-26T15:49:08,233 [main] INFO  (LoginPage.java:30) - Clicking on Login button
+2026-09-26T15:49:08,243 [main] INFO  (TestUtil.java:356) - Click [[EdgeDriver: MicrosoftEdge on windows (4f6f6e3cb07296d399f41b65040c6e50)] -> xpath: //*[@*='submit']]
+2026-09-26T15:49:08,252 [main] INFO  (TestUtil.java:378) - Find elementWhenVisible [[EdgeDriver: MicrosoftEdge on windows (4f6f6e3cb07296d399f41b65040c6e50)] -> xpath: //*[@*='submit']]
+2026-09-26T15:49:08,260 [main] INFO  (TestUtil.java:835) - Wait for clickability of element [[EdgeDriver: MicrosoftEdge on windows (4f6f6e3cb07296d399f41b65040c6e50)] -> xpath: //*[@*='submit']]
+2026-09-26T15:49:15,625 [main] INFO  (TestUtil.java:390) - Element displayed [[EdgeDriver: MicrosoftEdge on windows (4f6f6e3cb07296d399f41b65040c6e50)] -> xpath: //*[@*='client brand banner']]
+2026-09-26T15:53:24,349 [main] INFO  (TestBase.java:59) - browserName is: edge
+2026-09-26T15:53:24,353 [main] INFO  (TestBase.java:60) - url is: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-09-26T15:53:24,354 [main] INFO  (TestBase.java:62) - username is: Admin
+2026-09-26T15:53:24,354 [main] INFO  (TestBase.java:63) - password is: admin123
+2026-09-26T15:53:28,926 [main] INFO  (LoginPage.java:26) - Entering login credentials
+2026-09-26T15:53:29,933 [main] INFO  (TestUtil.java:475) - Enter text [[EdgeDriver: MicrosoftEdge on windows (2e64a0fa9bac3ca1f51fa08c7e15eef9)] -> xpath: //*[@*='username']]
+2026-09-26T15:53:29,935 [main] INFO  (TestUtil.java:387) - Find elementWhenVisible [[EdgeDriver: MicrosoftEdge on windows (2e64a0fa9bac3ca1f51fa08c7e15eef9)] -> xpath: //*[@*='username']]
+2026-09-26T15:53:29,954 [main] INFO  (TestUtil.java:866) - Wait for visibility of element [[EdgeDriver: MicrosoftEdge on windows (2e64a0fa9bac3ca1f51fa08c7e15eef9)] -> xpath: //*[@*='username']]
+2026-09-26T15:53:31,528 [main] INFO  (TestUtil.java:475) - Enter text [[EdgeDriver: MicrosoftEdge on windows (2e64a0fa9bac3ca1f51fa08c7e15eef9)] -> xpath: //*[@*='password']]
+2026-09-26T15:53:31,545 [main] INFO  (TestUtil.java:387) - Find elementWhenVisible [[EdgeDriver: MicrosoftEdge on windows (2e64a0fa9bac3ca1f51fa08c7e15eef9)] -> xpath: //*[@*='password']]
+2026-09-26T15:53:31,557 [main] INFO  (TestUtil.java:866) - Wait for visibility of element [[EdgeDriver: MicrosoftEdge on windows (2e64a0fa9bac3ca1f51fa08c7e15eef9)] -> xpath: //*[@*='password']]
+2026-09-26T15:53:32,735 [main] INFO  (LoginPage.java:30) - Clicking on Login button
+2026-09-26T15:53:32,744 [main] INFO  (TestUtil.java:377) - Click [[EdgeDriver: MicrosoftEdge on windows (2e64a0fa9bac3ca1f51fa08c7e15eef9)] -> xpath: //*[@*='submit']]
+2026-09-26T15:53:32,753 [main] INFO  (TestUtil.java:399) - Find elementWhenVisible [[EdgeDriver: MicrosoftEdge on windows (2e64a0fa9bac3ca1f51fa08c7e15eef9)] -> xpath: //*[@*='submit']]
+2026-09-26T15:53:32,761 [main] INFO  (TestUtil.java:856) - Wait for clickability of element [[EdgeDriver: MicrosoftEdge on windows (2e64a0fa9bac3ca1f51fa08c7e15eef9)] -> xpath: //*[@*='submit']]
+2026-09-26T15:53:36,633 [main] INFO  (TestUtil.java:411) - Element displayed [[EdgeDriver: MicrosoftEdge on windows (2e64a0fa9bac3ca1f51fa08c7e15eef9)] -> xpath: //*[@*='client brand banner']]
